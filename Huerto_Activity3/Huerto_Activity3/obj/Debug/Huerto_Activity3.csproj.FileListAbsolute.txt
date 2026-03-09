@@ -1,0 +1,10 @@
+C:\Users\win\source\repos\Huerto_Activity3\Huerto_Activity3\obj\Debug\Huerto_Activity3.csproj.AssemblyReference.cache
+C:\Users\win\source\repos\Huerto_Activity3\Huerto_Activity3\obj\Debug\Huerto_Activity3.Form1.resources
+C:\Users\win\source\repos\Huerto_Activity3\Huerto_Activity3\obj\Debug\Huerto_Activity3.Properties.Resources.resources
+C:\Users\win\source\repos\Huerto_Activity3\Huerto_Activity3\obj\Debug\Huerto_Activity3.csproj.GenerateResource.cache
+C:\Users\win\source\repos\Huerto_Activity3\Huerto_Activity3\obj\Debug\Huerto_Activity3.csproj.CoreCompileInputs.cache
+C:\Users\win\source\repos\Huerto_Activity3\Huerto_Activity3\bin\Debug\Huerto_Activity3.exe.config
+C:\Users\win\source\repos\Huerto_Activity3\Huerto_Activity3\bin\Debug\Huerto_Activity3.exe
+C:\Users\win\source\repos\Huerto_Activity3\Huerto_Activity3\bin\Debug\Huerto_Activity3.pdb
+C:\Users\win\source\repos\Huerto_Activity3\Huerto_Activity3\obj\Debug\Huerto_Activity3.exe
+C:\Users\win\source\repos\Huerto_Activity3\Huerto_Activity3\obj\Debug\Huerto_Activity3.pdb
